@@ -1,7 +1,7 @@
 **Model Creation/Validation:** Isaak
 
-**Data collection/cleaning:** 
+**Data collection/cleaning:** Arfaz
 
-**Visualization:**
+**Visualization:** Aleksia
 
-**AI Engineer (Sentiment Analysis):**
+**AI Engineer (Sentiment Analysis):** Harsh, Shaban
